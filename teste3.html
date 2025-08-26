@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    
+    </style>
+   
+</head>
+<body>
+    
+    <div class="game-area">
+      <img src="mario.gif" alt="" class="mario" id="mario">
+      <div class="ground"></div>
+    </div>
+    <script>
+      const mario = document.getElementById('mario');
+      let isJumping = false;
+// função para o mario pular
+     function jump(){
+        if (isJumping){
+            isJumping = true;
+            mario.style.botton ='200px';
+
+            setTimeout(() => {
+              mario.style.botton ='50px';
+              isJumping = false;
+
+            },600);
+    
+        }
+     }
+
+     //função que reconhece a tecla espaço
+     document.addEventListener('Keydown', function(event){
+        if (event.code === 'space'){
+            jump();
+        }
+     });
+
+    </script>
+</body>
+</html>
